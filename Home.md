@@ -9,3 +9,5 @@ Working on the FE;
 
 TRELLO Board ; https://trello.com/b/I3Sgt4d5/feedback-tracker 
 
+Check on th setting how tha pp is deployed on Heroku....
+
